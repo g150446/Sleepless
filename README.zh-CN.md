@@ -144,6 +144,12 @@ gh attestation verify Sleepless-*.zip -R Aboudjem/Sleepless
 </details>
 
 <details>
+<summary><b>合上盖子后还能继续把 iPad 当作随航（Sidecar）显示器使用吗？</b></summary>
+
+不能。Sleepless 能让 Mac 本身保持唤醒，但合上盖子仍会关闭显示器，macOS 会在那一刻结束随航。推迟锁屏的密码要求也无济于事。Mac 会继续运行，而 iPad 会回到它自己的锁定屏幕。如需继续使用随航，请保持盖子打开（可以调暗内建显示屏）。
+</details>
+
+<details>
 <summary><b>怎样停止它或移除它？</b></summary>
 
 把开关关掉，或者让定时器或电量下限替你关掉它，正常睡眠就会恢复。重启同样会把它重置。`./uninstall.sh` 会移除应用、登录项和 sudoers 授权，然后证明授权已经清除。

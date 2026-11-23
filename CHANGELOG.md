@@ -10,6 +10,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Auto-off timer now offers 15m and 30m choices in addition to the existing 1h and 2h.
 
+### Documentation
+- FAQ: explain that a Sidecar (iPad) display can't stay connected with the lid closed.
+  Closing the lid turns the displays off and macOS ends Sidecar at that moment, even
+  though Sleepless keeps the Mac awake; delaying the screen-lock password doesn't help.
+
 ## [1.2.7] - 2026-06-03
 
 ### Changed

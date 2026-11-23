@@ -142,6 +142,12 @@ Eine eng gefasste `sudo`-Berechtigung (zwei exakte `pmset`-Befehle), damit eine 
 </details>
 
 <details>
+<summary><b>Kann ich ein iPad bei geschlossenem Deckel weiter als Sidecar-Display nutzen?</b></summary>
+
+Nein. Sleepless hält den Mac selbst wach, aber beim Schließen des Deckels werden die Displays trotzdem ausgeschaltet, und macOS beendet Sidecar in diesem Moment. Eine verzögerte Passwortabfrage für die Bildschirmsperre ändert daran nichts. Das iPad kehrt zu seinem eigenen Sperrbildschirm zurück, während der Mac weiterläuft. Lass den Deckel offen (das interne Display darfst du abdunkeln), um Sidecar weiter zu nutzen.
+</details>
+
+<details>
 <summary><b>Wie stoppe oder entferne ich es?</b></summary>
 
 Leg den Schalter auf aus, oder lass den Timer oder den Akku-Mindeststand abschalten, und der normale Ruhezustand kehrt zurück. Ein Neustart setzt es ebenfalls zurück. `./uninstall.sh` entfernt die App, den Anmelde-Eintrag und die sudoers-Berechtigung und belegt dann, dass die Berechtigung weg ist.

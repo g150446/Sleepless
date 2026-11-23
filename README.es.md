@@ -142,6 +142,12 @@ Un único permiso `sudo` de alcance reducido (dos comandos `pmset` exactos) para
 </details>
 
 <details>
+<summary><b>¿Puedo seguir usando un iPad como pantalla Sidecar con la tapa cerrada?</b></summary>
+
+No. Sleepless mantiene el Mac despierto, pero al cerrar la tapa las pantallas se apagan igualmente y macOS finaliza Sidecar en ese momento. Retrasar la solicitud de contraseña del bloqueo de pantalla no ayuda. El iPad vuelve a su propia pantalla de bloqueo mientras el Mac sigue funcionando. Para seguir con Sidecar, deja la tapa abierta (puedes bajar el brillo de la pantalla integrada).
+</details>
+
+<details>
 <summary><b>¿cómo lo detengo o lo elimino?</b></summary>
 
 Desactiva el interruptor, o deja que el temporizador o el nivel mínimo de batería lo hagan, y el sueño normal vuelve. Un reinicio también lo restablece. `./uninstall.sh` elimina la app, el elemento de inicio de sesión y el permiso de sudoers, y luego demuestra que el permiso ha desaparecido.

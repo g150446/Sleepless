@@ -142,6 +142,12 @@ Une seule autorisation `sudo` au périmètre strict (deux commandes `pmset` exac
 </details>
 
 <details>
+<summary><b>Puis-je continuer à utiliser un iPad comme écran Sidecar avec le capot fermé ?</b></summary>
+
+Non. Sleepless garde le Mac éveillé, mais fermer le capot éteint quand même les écrans, et macOS met fin à Sidecar à ce moment-là. Retarder la demande de mot de passe du verrouillage d'écran n'y change rien. L'iPad revient à son propre écran verrouillé pendant que le Mac continue de tourner. Pour rester en Sidecar, gardez le capot ouvert (vous pouvez baisser la luminosité de l'écran intégré).
+</details>
+
+<details>
 <summary><b>Comment l'arrêter ou le supprimer ?</b></summary>
 
 Désactivez l'interrupteur, ou laissez la minuterie ou le plancher de batterie le faire, et la veille normale revient. Un redémarrage le réinitialise aussi. `./uninstall.sh` supprime l'application, l'élément de connexion et l'autorisation sudoers, puis prouve que l'autorisation a disparu.

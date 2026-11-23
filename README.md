@@ -142,6 +142,12 @@ One tightly scoped `sudo` grant (two exact `pmset` commands) so a GUI app can fl
 </details>
 
 <details>
+<summary><b>Can I keep using an iPad as a Sidecar display with the lid closed?</b></summary>
+
+No. Sleepless keeps the Mac itself awake, but closing the lid still turns the displays off, and macOS ends Sidecar the moment that happens. Delaying the screen-lock password does not help. The iPad drops back to its own Lock Screen while the Mac keeps running. Keep the lid open (you can dim the built-in display) to stay on Sidecar.
+</details>
+
+<details>
 <summary><b>How do I stop it or remove it?</b></summary>
 
 Flip the switch off, or let the timer or battery floor do it, and normal sleep returns. A reboot also resets it. `./uninstall.sh` removes the app, login item, and the sudoers grant, then proves the grant is gone.
